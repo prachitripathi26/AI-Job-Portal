@@ -22,7 +22,7 @@ app.get("/", (req, res) => {
   res.send("AI Job Portal Running");
 });
 
-mongoose.connect("mongodb+srv://jobportal:job123@cluster0.44vxpaq.mongodb.net/aijobportal")
+mongoose.connect("YOUR_MONGODB_URL")
 .then(() => console.log("MongoDB Atlas Connected"))
 .catch((err) => console.log(err));
 
